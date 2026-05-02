@@ -1,0 +1,40 @@
+{
+  "name": "fabrica-agency-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "sanity:dev": "sanity dev",
+    "sanity:deploy": "sanity deploy",
+    "sanity:build": "sanity build"
+  },
+  "dependencies": {
+    "next": "14.2.13",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "framer-motion": "11.5.4",
+    "lucide-react": "0.441.0",
+    "clsx": "2.1.1",
+    "tailwind-merge": "2.5.2",
+    "@sanity/client": "6.21.3",
+    "@sanity/image-url": "1.0.2",
+    "@portabletext/react": "3.1.0",
+    "next-sanity": "9.5.4",
+    "sanity": "3.57.4",
+    "styled-components": "6.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "22.5.5",
+    "@types/react": "18.3.5",
+    "@types/react-dom": "18.3.0",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.47",
+    "tailwindcss": "3.4.12",
+    "typescript": "5.6.2",
+    "eslint": "8.57.1",
+    "eslint-config-next": "14.2.13"
+  }
+}
